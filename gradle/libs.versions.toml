@@ -4,7 +4,7 @@ version = "1.0"
 [versions]
 asm = "9.11"
 checkstyle = "12.3.1"
-hytale = "0.7.1"
+hytale = "0.8.0-pre.8"
 indra = "4.1.0"
 tinylog = "2.8.1"
 
